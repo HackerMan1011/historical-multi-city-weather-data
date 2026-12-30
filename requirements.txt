@@ -1,0 +1,4 @@
+# Local scripts only. weather_daily_spark_job.py runs on Databricks, which provides pyspark.
+pandas==3.0.5
+pyarrow==27.0.0
+requests==2.34.2
